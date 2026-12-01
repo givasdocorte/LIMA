@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Arena Pro Sports</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="pagina-catalogo">
+
+    <header id="cabecalho-principal">
+        <h1>Arena Pro Sports — Catálogo 2026</h1>
+        <p><strong>Equipamentos de Alta Performance e Vestuário Técnico</strong></p>
+        <hr>
+    </header>
+
+    <main id="conteudo-principal">
+        
+        <!-- SEÇÃO 1: LISTAS -->
+        <section id="secao-listas">
+            <h2>1. Departamentos e Catálogo</h2>
+            <p>Explore nossa linha por modalidades, ranking e especificações.</p>
+
+            <h3>Categorias</h3>
+            <ul class="lista-categorias">
+                <li><strong>Esportes Coletivos</strong>
+                    <ul class="sublista-categorias">
+                        <li>Futebol (Chuteiras, Bolas, Caneleiras)</li>
+                        <li>Basquete e Voleibol (Tênis, Bolas, Joelheiras)</li>
+                    </ul>
+                </li>
+                <li><strong>Corrida & Atletismo</strong>
+                    <ul class="sublista-categorias">
+                        <li>Calçados com Placa de Carbono</li>
+                        <li>Relógios GPS e Vestuário UV</li>
+                    </ul>
+                </li>
+                <li><strong>Musculação & Cross Training</strong>
+                    <ul class="sublista-categorias">
+                        <li>Halteres, Kettlebells e Anilhas</li>
+                        <li>Cinturões LPO e Munhequeiras</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3>Top 3 Mais Procurados</h3>
+            <ol class="lista-ranking">
+                <li>Tênis CarbonFly Pro 3 — <em>Corrida</em></li>
+                <li>Bola Oficial Match Pro — <em>Futebol</em></li>
+                <li>Kit Kettlebell Emborrachado — <em>Cross Training</em></li>
+            </ol>
+
+            <h3>Glossário Técnico</h3>
+            <dl class="glossario-tecnico">
+                <dt><strong>Tecido Dry-Fit</strong></dt>
+                <dd>Malha que transporta o suor para fora, acelerando a evaporação.</dd>
+
+                <dt><strong>Costura Termoselada</strong></dt>
+                <dd>Fusão térmica sem linhas que garante 0% de absorção de água.</dd>
+            </dl>
+        </section>
+
+        <hr class="divisor-secao">
+
+        <!-- SEÇÃO 2: TABELA DE PRODUTOS -->
+        <section id="secao-tabela-produtos">
+            <h2>2. Especificações e Disponibilidade</h2>
+            <p>Detalhes técnicos, valores e estoque dos itens em destaque.</p>
+
+            <div class="container-tabela">
+                <table class="tabela-produtos">
+                    <caption><strong>Tabela 01: Catálogo Técnico — Estoque Central</strong></caption>
+                    <thead>
+                        <tr>
+                            <th>Categoria</th>
+                            <th>Produto</th>
+                            <th>Especificações</th>
+                            <th class="col-preco">Preço</th>
+                            <th class="col-status">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2" class="celula-categoria"><strong>Corrida</strong></td>
+                            <td><strong>Tênis CarbonFly Pro 3</strong><br><small>COR-001</small></td>
+                            <td>Placa de carbono; Drop 8mm; 195g.</td>
+                            <td class="col-preco"><strong>R$ 899,90</strong></td>
+                            <td class="col-status status-disponivel"><strong>Em Estoque</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Relógio GPS Titan X</strong><br><small>COR-014</small></td>
+                            <td>GPS multibanda, bateria 14 dias, 10 ATM.</td>
+                            <td class="col-preco"><strong>R$ 1.450,00</strong></td>
+                            <td class="col-status status-alerta"><strong>Últimas Unid.</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="celula-categoria"><strong>Futebol</strong></td>
+                            <td><strong>Bola Match Pro</strong><br><small>FUT-102</small></td>
+                            <td>68-70cm; Câmara de butil; Termoselada.</td>
+                            <td class="col-preco"><strong>R$ 349,90</strong></td>
+                            <td class="col-status status-esgotado"><strong>Esgotado</strong></td>
+                        </tr>
+                        <tr class="linha-destaque">
+                            <td class="celula-categoria"><strong>Cross Training</strong></td>
+                            <td><strong>Kettlebell 16kg</strong><br><small>CRO-305</small></td>
+                            <td>Ferro fundido com pintura eletrostática.</td>
+                            <td class="col-preco"><strong>R$ 289,90</strong></td>
+                            <td class="col-status status-disponivel"><strong>Em Estoque</strong></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="5"><small><em>* Valores sujeitos a alteração sem aviso prévio.</em></small></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <hr class="divisor-secao">
+
+        <!-- SEÇÃO 3: TABELA ENCADEADA -->
+        <section id="secao-cadeia-suprimentos">
+            <h2>3. Suprimentos e Fornecedores</h2>
+            <p>Relação de distribuidores homologados e custos por lote.</p>
+
+            <div class="container-tabela">
+                <table class="tabela-suprimentos-pai">
+                    <caption><strong>Tabela 02: Matriz de Compras</strong></caption>
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th class="col-preco">Venda</th>
+                            <th>Fornecedores e Custo (Tabela Interna)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="celula-produto-pai">
+                                <strong>Tênis CarbonFly Pro 3</strong><br>
+                                <span class="badge-margem">Margem: 45%</span>
+                            </td>
+                            <td class="col-preco"><strong>R$ 899,90</strong></td>
+                            <td class="celula-hospedeira">
+                                <table class="tabela-fornecedores-filha">
+                                    <thead>
+                                        <tr>
+                                            <th>Fornecedor</th>
+                                            <th>Prazo</th>
+                                            <th class="col-preco">Custo Unit.</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>RunTech Ltda</strong></td>
+                                            <td>3 dias</td>
+                                            <td class="col-preco custo-melhor"><strong>R$ 485,00</strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Global Sports S.A.</td>
+                                            <td>10 dias</td>
+                                            <td class="col-preco">R$ 460,00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr class="divisor-secao">
+
+        <!-- SEÇÃO 4: FORMULÁRIO -->
+        <section id="secao-cadastro-cliente">
+            <h2>4. Cadastro — Clube Arena Pro</h2>
+            <p>Receba alertas de reposição e descontos exclusivos.</p>
+
+            <form action="#" method="POST" class="formulario-cadastro">
+                <fieldset class="grupo-campos">
+                    <legend>Dados Pessoais</legend>
+                    <div class="campo-form">
+                        <label for="nome-cliente">Nome Completo *</label>
+                        <input type="text" id="nome-cliente" name="nome_cliente" placeholder="Ex.: Mariana Silva" required>
+                    </div>
+                    <div class="linha-dupla">
+                        <div class="campo-form">
+                            <label for="email-cliente">E-mail *</label>
+                            <input type="email" id="email-cliente" name="email_cliente" placeholder="mariana@email.com" required>
+                        </div>
+                        <div class="campo-form">
+                            <label for="telefone-cliente">WhatsApp *</label>
+                            <input type="tel" id="telefone-cliente" name="telefone_cliente" placeholder="(11) 99999-9999" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="grupo-campos">
+                    <legend>Perfil Esportivo</legend>
+                    <div class="campo-form">
+                        <label for="esporte-favorito">Modalidade Principal *</label>
+                        <select id="esporte-favorito" name="esporte_favorito" required>
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="corrida">Corrida e Atletismo</option>
+                            <option value="futebol">Futebol</option>
+                            <option value="musculacao">Musculação e Cross Training</option>
+                        </select>
+                    </div>
+                    <div class="campo-form">
+                        <label>Nível:</label>
+                        <div class="grupo-opcoes">
+                            <label class="opcao-inline"><input type="radio" name="nivel" value="iniciante" checked> Iniciante</label>
+                            <label class="opcao-inline"><input type="radio" name="nivel" value="intermediario"> Intermediário</label>
+                            <label class="opcao-inline"><input type="radio" name="nivel" value="profissional"> Competidor</label>
+                        </div>
+                    </div>
+                    <div class="campo-form">
+                        <label for="observacoes">Observações</label>
+                        <textarea id="observacoes" name="observacoes" rows="2" placeholder="Equipamentos de interesse..."></textarea>
+                    </div>
+                </fieldset>
+
+                <div class="acoes-formulario">
+                    <button type="reset" class="btn-limpar">Limpar</button>
+                    <button type="submit" class="btn-enviar">Concluir Cadastro</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="rodape-principal">
+        <hr>
+        <p><small>Arena Pro Sports © 2026 — Catálogo Institucional.</small></p>
+    </footer>
+
+</body>
+</html>

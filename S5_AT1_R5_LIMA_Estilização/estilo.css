@@ -1,0 +1,388 @@
+/* ==========================================================================
+   ESTILO EXTERNO - ARENA PRO SPORTS (FEITO À MÃO / CADERNO)
+   Identidade: Simples, artesanal, estilo anotação em papel (azul, preto e branco).
+   ========================================================================== */
+
+:root {
+    --preto: #0B1120;         /* Caneta preta */
+    --azul-marinho: #0F294A;  /* Caneta azul escura */
+    --azul-royal: #1D4ED8;    /* Caneta BIC azul */
+    --azul-celeste: #0284C7;  /* Marca-texto / sublinhado azul claro */
+    --azul-suave: #E0F2FE;    /* Destaque leve em papel */
+    --azul-gelo: #F0F7FF;     /* Folha de papel azulada */
+    --branco: #FFFFFF;        /* Folha branca */
+    --borda: #CBD5E1;         /* Pauta de caderno */
+}
+
+/* Reset simples */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.pagina-catalogo {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: var(--azul-gelo);
+    color: var(--preto);
+    line-height: 1.6;
+}
+
+/* Cabeçalho simples como topo de folha */
+#cabecalho-principal {
+    background-color: var(--branco);
+    color: var(--preto);
+    text-align: center;
+    padding: 32px 20px;
+    border-bottom: 2px dashed var(--preto);
+}
+
+#cabecalho-principal h1 {
+    font-size: 1.9rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#cabecalho-principal p {
+    color: var(--azul-marinho);
+    font-size: 0.95rem;
+}
+
+#cabecalho-principal hr {
+    width: 140px;
+    border: none;
+    border-top: 2px dotted var(--azul-royal);
+    margin: 14px auto 0;
+}
+
+/* Container central */
+#conteudo-principal {
+    max-width: 900px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+/* Seções como fichas de papel simples */
+section {
+    background-color: var(--branco);
+    padding: 24px;
+    border: 2px solid var(--preto);
+    border-radius: 6px;
+}
+
+section h2 {
+    color: var(--azul-marinho);
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 2px dashed var(--azul-celeste);
+}
+
+section h3 {
+    color: var(--preto);
+    font-size: 1.05rem;
+    margin: 22px 0 10px;
+    text-decoration: underline;
+    text-decoration-color: var(--azul-royal);
+    text-underline-offset: 4px;
+}
+
+section > p {
+    margin-bottom: 16px;
+    color: var(--azul-marinho);
+    font-size: 0.95rem;
+}
+
+hr.divisor-secao {
+    border: none;
+    border-top: 1px dashed var(--borda);
+    margin: 24px 0;
+}
+
+/* Listas simples estilo anotação */
+.lista-categorias {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+}
+
+.lista-categorias > li {
+    background-color: var(--azul-gelo);
+    border: 1px dashed var(--azul-marinho);
+    padding: 14px;
+}
+
+.lista-categorias > li > strong {
+    display: block;
+    color: var(--azul-royal);
+    margin-bottom: 6px;
+}
+
+.sublista-categorias {
+    list-style-type: "- ";
+    padding-left: 16px;
+    font-size: 0.9rem;
+}
+
+.sublista-categorias li {
+    margin-bottom: 4px;
+}
+
+/* Ranking simples */
+.lista-ranking {
+    padding-left: 24px;
+}
+
+.lista-ranking li {
+    padding: 6px 8px;
+    margin-bottom: 6px;
+    background-color: var(--azul-gelo);
+    border-left: 3px solid var(--azul-royal);
+}
+
+.lista-ranking li em {
+    color: var(--azul-celeste);
+    font-style: normal;
+}
+
+/* Glossário como nota de rodapé/caderno */
+.glossario-tecnico {
+    background-color: var(--azul-suave);
+    padding: 16px;
+    border: 1px dashed var(--preto);
+}
+
+.glossario-tecnico dt {
+    color: var(--preto);
+    margin-top: 8px;
+}
+
+.glossario-tecnico dt:first-child {
+    margin-top: 0;
+}
+
+.glossario-tecnico dd {
+    padding-left: 14px;
+    margin-top: 2px;
+    font-size: 0.92rem;
+}
+
+/* Tabelas simples riscadas à mão */
+.container-tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 8px;
+    color: var(--azul-marinho);
+}
+
+th, td {
+    padding: 10px 12px;
+    border: 1px solid var(--preto);
+}
+
+.tabela-produtos thead tr,
+.tabela-fornecedores-filha thead tr {
+    background-color: var(--azul-suave);
+    color: var(--preto);
+}
+
+.tabela-suprimentos-pai thead tr {
+    background-color: var(--azul-marinho);
+    color: var(--branco);
+}
+
+.celula-categoria {
+    background-color: var(--azul-gelo);
+    color: var(--azul-marinho);
+    text-align: center;
+}
+
+.col-preco {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.col-status {
+    text-align: center;
+}
+
+/* Status simples */
+.status-disponivel, .custo-melhor {
+    background-color: var(--azul-suave);
+    color: var(--azul-royal);
+}
+
+.status-alerta {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.status-esgotado {
+    background-color: var(--azul-gelo);
+    color: #475569;
+}
+
+.linha-destaque, .celula-produto-pai {
+    background-color: var(--azul-gelo);
+}
+
+.celula-hospedeira {
+    background-color: var(--branco);
+}
+
+.badge-margem {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 2px 6px;
+    border: 1px dashed var(--azul-royal);
+    color: var(--azul-royal);
+    font-size: 0.8rem;
+}
+
+tfoot td {
+    background-color: var(--azul-gelo);
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* Formulário simples estilo ficha preenchível */
+.formulario-cadastro {
+    max-width: 700px;
+}
+
+.grupo-campos {
+    border: 1px dashed var(--preto);
+    background-color: var(--azul-gelo);
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.grupo-campos legend {
+    background-color: var(--branco);
+    color: var(--azul-marinho);
+    padding: 2px 10px;
+    border: 1px solid var(--preto);
+    font-weight: bold;
+}
+
+.campo-form {
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-form label {
+    font-weight: bold;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+}
+
+.linha-dupla {
+    display: flex;
+    gap: 14px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    background-color: var(--branco);
+    border: 1px solid var(--preto);
+    font-family: inherit;
+    font-size: 0.92rem;
+    color: var(--preto);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    background-color: var(--azul-suave);
+    border-color: var(--azul-royal);
+}
+
+.grupo-opcoes {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.opcao-inline {
+    font-weight: normal !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+button {
+    padding: 10px 20px;
+    font-family: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid var(--preto);
+}
+
+.btn-limpar {
+    background-color: var(--branco);
+    color: var(--preto);
+}
+
+.btn-limpar:hover {
+    background-color: var(--azul-gelo);
+}
+
+.btn-enviar {
+    background-color: var(--azul-royal);
+    color: var(--branco);
+}
+
+.btn-enviar:hover {
+    background-color: var(--azul-marinho);
+}
+
+/* Rodapé simples */
+#rodape-principal {
+    background-color: var(--branco);
+    color: var(--preto);
+    text-align: center;
+    padding: 20px;
+    margin-top: 36px;
+    border-top: 2px dashed var(--preto);
+}
+
+#rodape-principal hr {
+    display: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .linha-dupla, .acoes-formulario {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
